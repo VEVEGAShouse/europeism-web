@@ -40,6 +40,7 @@ a { color: inherit; }
 .k--force { border-bottom: 1px dashed var(--dim); }
 .k--thought { border-bottom: 1px solid var(--paper); }
 .draft .seg__t { font-size: clamp(35px, 3.85vw, 61px); }
+.draft .seg__p { max-width: 26em; }
 .stamp { margin: 26px 0 0; display: inline-block; color: var(--dim); border-top: 1px dashed currentColor; padding-top: 10px; }
 .stamp--t { color: var(--paper); border-top-style: solid; }
 .stamp--live { color: var(--red); border-top: 1px solid var(--red); }
