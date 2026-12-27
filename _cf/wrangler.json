@@ -1,0 +1,11 @@
+{
+  "$comment": "TEST copy of europeism.com on Cloudflare (27 Dec 2026). It has no domain: europeism.com is still served by GitHub Pages. The domain moves only with VE VEGAS's yes, and then TEST goes.",
+  "name": "europeism-pruebas",
+  "main": "worker.js",
+  "account_id": "a57907766757a250f6932e748ff4e325",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "..", "binding": "ASSETS", "html_handling": "none", "not_found_handling": "none", "run_worker_first": true },
+  "vars": { "DOMAIN": "europeism.com", "TEST": "1" }
+}
