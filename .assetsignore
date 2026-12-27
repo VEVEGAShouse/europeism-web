@@ -1,0 +1,10 @@
+.git
+.github
+.gitignore
+.assetsignore
+.wrangler
+_cf
+_dev
+node_modules
+CNAME
+*.md
