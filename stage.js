@@ -269,9 +269,19 @@ function render() {
   const esc = s => s.replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
   lines.innerHTML = load().concat(seed).slice(0, 8).map(s => '<li><b>Europe is</b> ' + esc(s) + '</li>').join('');
 }
+// the sentence also reaches VE VEGAS, as the line under the box says: her Studio keeps it with the day and the country (Analytics › Overview › Europeism)
+function send(text) {
+  let mine = false; try { mine = localStorage.getItem('me') === '1'; } catch (err) {} // her own browser: door.js marks it
+  const to = 'https://www.vevegas.com/studio/api/door', body = JSON.stringify({ say: 'sentence', text, mine });
+  fetch(to, { method: 'POST', mode: 'no-cors', keepalive: true, body }).catch(() => { if (navigator.sendBeacon) navigator.sendBeacon(to, body); });
+}
+let typed = false; // by a person: a program that fills the box leaves no trusted input
+document.getElementById('sentIn').addEventListener('input', e => { typed = e.isTrusted; });
 document.getElementById('sent').addEventListener('submit', e => {
   e.preventDefault();
   const v = document.getElementById('sentIn').value.trim(); if (!v) return;
+  if (typed && !navigator.webdriver) send(v);
+  typed = false;
   const l = load(); l.unshift(v.endsWith('.') ? v : v + '.');
   try { localStorage.setItem(KEY, JSON.stringify(l.slice(0, 20))); } catch (err) {}
   document.getElementById('sentIn').value = ''; render();
