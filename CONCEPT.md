@@ -16,10 +16,10 @@ Europa no existe: es una idea que solo existe mientras la pensamos. Europeism es
 - **Portada:** «Europe does not exist.», con el «not» tachado en rojo. Debajo, un mapa de puntos de Eurasia con una frontera roja que viaja por los lugares donde la historia la ha puesto. Si mueves el ratón, la frontera la pones tú.
 - **Los borradores:** fichas de papel apiladas con sellos de estado («Collapsed», «Never tried», «In force · for now»). La última está en blanco, con el cursor parpadeando.
 - **Doce tesis:** sobre azul, con un círculo de doce estrellas que se van encendiendo al leerlas.
-- **Completa la frase:** «Europe is…». Lo que escribe cada visitante solo se guarda en su navegador; aún no hay base de datos.
+- **Completa la frase:** «Europe is…». Lo que escribe cada visitante le llega a VE VEGAS a su Studio, con el día y el país y sin nombre, para leerlo y poder citarlo (decidido el 27 de diciembre de 2026). La página lo dice debajo de la casilla, y no enseña a nadie las frases de otros.
 - **Reloj en directo, en hora de Bruselas:** el borrador se está escribiendo ahora.
 
 ## Pendiente de decidir
 - El formato de la llamada colectiva (manifiesto abierto, encuentros, publicación, asamblea).
 - El correo de contacto. Por ahora el enlace «Join» abre un correo a admin@fronttier.io.
-- Si guardar las frases de los visitantes, lo que requeriría una base de datos sencilla.
+- Si enseñar en la página algunas frases de los visitantes, elegidas por VE VEGAS.

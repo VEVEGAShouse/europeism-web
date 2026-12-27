@@ -10,3 +10,5 @@ Europeism: «un palimpsesto en 19 borradores». HTML, CSS y JavaScript estático
 Para cambiar un texto: abre `index.html` en GitHub, pulsa el lápiz, edita y pulsa **Commit changes**.
 
 Analítica: `door.js` cuenta las visitas para el Studio de VE VEGAS (Analytics › Overview), sin cookies y sin guardar nada de quién entra. Cuenta de dónde llegan, hasta qué parte de la página bajan (`data-at` en `index.html`), cuánto se quedan y qué pulsan (`data-do`). Si cambias o añades una parte o un botón con esos nombres, cámbialo también en el Studio (`src/lib/analytics/sites.ts`): un nombre que no esté en los dos sitios no se cuenta.
+
+Las frases: lo que alguien escribe en «Europe is…» llega entero al Studio de VE VEGAS (Analytics › Overview › Europeism), con el día y el país, sin nombre. Lo dice la línea que hay debajo de la casilla (`sentNote` en `index.html`): si cambia lo que se guarda o para qué, cambia también esa línea. Las frases de otros no se enseñan en la página; quien escribe solo ve la suya, guardada en su navegador.

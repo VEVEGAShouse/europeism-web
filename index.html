@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
   <header class="bar mono">
@@ -146,9 +146,10 @@
     </div>
     <form class="sent" id="sent" data-do="sentence" autocomplete="off">
       <label class="mono sent__k" for="sentIn">Europe is</label>
-      <input id="sentIn" name="s" maxlength="90" placeholder="…finish the sentence">
+      <input id="sentIn" name="s" maxlength="90" placeholder="…finish the sentence" aria-describedby="sentNote">
       <button type="submit" class="mono">Add to the draft →</button>
     </form>
+    <p class="mono sent__n" id="sentNote">VE VEGAS reads every sentence and may quote it. She sees your country, not your name.</p>
     <ol class="lines mono" id="lines" aria-live="polite"></ol>
     <a class="join" data-do="join" href="mailto:admin@fronttier.io?subject=Europeism%20%E2%80%94%20I%20want%20to%20write%20draft%2019"><span class="mono">Join the people writing it</span> admin@fronttier.io <i>→</i></a>
   </section>
@@ -160,7 +161,7 @@
     <a href="https://fronttier.io" data-do="fronttier">A FRONTTIER AS project ↗</a>
   </footer>
 
-  <script type="module" src="stage.js?v=7"></script>
+  <script type="module" src="stage.js?v=8"></script>
   <script src="door.js?v=2" defer></script>
 </body>
 </html>
